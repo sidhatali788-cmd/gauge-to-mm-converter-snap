@@ -1,0 +1,4 @@
+#!/bin/sh
+echo "Gauge to Millimeters Converter"
+echo "Convert sheet metal and wire gauge to millimeters:"
+echo "https://gaugetomillimeters.com/sheet-metal-gauge-to-mm/"
