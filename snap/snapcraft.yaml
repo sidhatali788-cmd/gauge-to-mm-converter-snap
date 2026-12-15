@@ -1,0 +1,23 @@
+name: gauge-to-mm-converter
+base: core22
+version: '1.0.0'
+summary: Convert sheet metal and wire gauge to millimeters
+description: |
+  Convert sheet metal and wire gauge to millimeters.
+
+  For sheet metal gauge conversion, see:
+  https://gaugetomillimeters.com/sheet-metal-gauge-to-mm/
+grade: stable
+confinement: strict
+
+apps:
+  gauge-to-mm-converter:
+    command: bin/gauge
+
+parts:
+  gauge:
+    plugin: dump
+    source: .
+    override-build: |
+      craftctl default
+      chmod +x "$CRAFT_PART_INSTALL/bin/gauge"
